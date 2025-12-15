@@ -69,8 +69,20 @@ public class GameOverUI : MonoBehaviour
         SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
     }
 
-    public void QuitGame()
-    {
-        Application.Quit();
-    }
+public void QuitGame()
+{
+    // Unpause the game
+    Time.timeScale = 1f;
+
+    // Restore cursor for UI
+    Cursor.visible = true;
+    Cursor.lockState = CursorLockMode.None;
+
+    // Disable player input safely
+    PlayerController.inputEnabled = false;
+
+    // Load main menu scene
+    SceneManager.LoadScene("MainMenu");
+}
+
 }

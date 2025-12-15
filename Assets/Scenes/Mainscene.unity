@@ -1178,6 +1178,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PauseMenu
   pauseMenu: {fileID: 1864133372}
   isMuted: 0
+  mainMenuSceneName: MainMenu
 --- !u!114 &204174393
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2970,7 +2971,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 54.18933, y: 94}
+  m_AnchoredPosition: {x: 391, y: 191}
   m_SizeDelta: {x: 172.4, y: 52.8571}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &630603900
@@ -3289,7 +3290,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -118.5, y: 20}
+  m_AnchoredPosition: {x: -178, y: 20}
   m_SizeDelta: {x: 200, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &699082636
@@ -5529,7 +5530,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -118.5, y: -25}
+  m_AnchoredPosition: {x: -178, y: -25}
   m_SizeDelta: {x: 200, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &1112178350
@@ -5738,7 +5739,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 147, y: -3}
+  m_AnchoredPosition: {x: 114, y: -3}
   m_SizeDelta: {x: 200, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &1197198075
@@ -5998,7 +5999,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -118.5, y: -97.1}
+  m_AnchoredPosition: {x: -178, y: -97.1}
   m_SizeDelta: {x: 200, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &1265099190
@@ -9854,7 +9855,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.48931542, y: 0.5}
   m_AnchorMax: {x: 0.52500004, y: 0.5}
-  m_AnchoredPosition: {x: -161.3, y: -62.4}
+  m_AnchoredPosition: {x: -220.8, y: -62.4}
   m_SizeDelta: {x: 92.591995, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &2146583262
